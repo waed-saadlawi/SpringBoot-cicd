@@ -3,7 +3,7 @@ name: Créer, pousser et déployer sur EC2
 on:
   push:
     branches:
-      - main   # ou "principal" si ta branche s'appelle principal
+      - main   # ou "principal" si ta branche s'appelle principal fff
 
 jobs:
   build-and-deploy:
